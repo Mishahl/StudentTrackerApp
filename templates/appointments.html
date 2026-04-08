@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointments</title>
+</head>
+<body>
+    <h1>Appointments</h1>
+
+    <a href="/">Home</a> |
+    <a href="/appointments/add">Book Appointment</a> |
+    <a href="/students">Students</a> |
+    <a href="/lecturers">Lecturers</a> |
+    <a href="/dashboard">Dashboard</a>
+
+    <br><br>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>ID</th>
+            <th>Student</th>
+            <th>Lecturer</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Purpose</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+        {% for appointment in appointments %}
+        <tr>
+            <td>{{ appointment.appointment_id }}</td>
+            <td>{{ appointment.student_first_name }} {{ appointment.student_last_name }}</td>
+            <td>{{ appointment.lecturer_first_name }} {{ appointment.lecturer_last_name }}</td>
+            <td>{{ appointment.appointment_date }}</td>
+            <td>{{ appointment.appointment_time }}</td>
+            <td>{{ appointment.purpose }}</td>
+            <td>{{ appointment.status }}</td>
+            <td>
+                <a href="{{ url_for('appointment_details', appointment_id=appointment.appointment_id) }}">View</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

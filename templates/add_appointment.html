@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Appointment</title>
+</head>
+<body>
+    <h1>Book Appointment</h1>
+
+    <form method="POST">
+        <label>Student:</label><br>
+        <select name="student_id" required>
+            {% for student in students %}
+            <option value="{{ student.student_id }}">{{ student.first_name }} {{ student.last_name }}</option>
+            {% endfor %}
+        </select><br><br>
+
+        <label>Lecturer:</label><br>
+        <select name="lecturer_id" required>
+            {% for lecturer in lecturers %}
+            <option value="{{ lecturer.lecturer_id }}">{{ lecturer.first_name }} {{ lecturer.last_name }}</option>
+            {% endfor %}
+        </select><br><br>
+
+        <label>Date:</label><br>
+        <input type="date" name="appointment_date" required><br><br>
+
+        <label>Time:</label><br>
+        <input type="time" name="appointment_time" required><br><br>
+
+        <label>Purpose:</label><br>
+        <input type="text" name="purpose" required><br><br>
+
+        <label>Status:</label><br>
+        <select name="status" required>
+            <option value="Scheduled">Scheduled</option>
+            <option value="Completed">Completed</option>
+            <option value="Cancelled">Cancelled</option>
+        </select><br><br>
+
+        <button type="submit">Save Appointment</button>
+    </form>
+
+    <br>
+    <a href="/appointments">Back to Appointments</a>
+</body>
+</html>

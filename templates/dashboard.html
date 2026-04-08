@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+    <h1>Dashboard</h1>
+
+    <p><strong>Total Lecturers:</strong> {{ total_lecturers }}</p>
+    <p><strong>Total Students:</strong> {{ total_students }}</p>
+    <p><strong>Total Appointments:</strong> {{ total_appointments }}</p>
+    <p><strong>Pending Appointments:</strong> {{ pending_appointments }}</p>
+    <p><strong>Approved Appointments:</strong> {{ approved_appointments }}</p>
+    <p><strong>Cancelled Appointments:</strong> {{ cancelled_appointments }}</p>
+
+    <br>
+    <a href="/appointments">View Appointments</a> |
+    <a href="/students">View Students</a> |
+    <a href="/lecturers">View Lecturers</a>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointment Details</title>
+</head>
+<body>
+    <h1>Appointment Details</h1>
+
+    <p><strong>Student:</strong> {{ appointment.student_first_name }} {{ appointment.student_last_name }} ({{ appointment.student_number }})</p>
+    <p><strong>Student Email:</strong> {{ appointment.student_email }}</p>
+
+    <p><strong>Lecturer:</strong> {{ appointment.lecturer_first_name }} {{ appointment.lecturer_last_name }}</p>
+    <p><strong>Department:</strong> {{ appointment.department }}</p>
+    <p><strong>Lecturer Email:</strong> {{ appointment.lecturer_email }}</p>
+
+    <p><strong>Date:</strong> {{ appointment.appointment_date }}</p>
+    <p><strong>Time:</strong> {{ appointment.appointment_time }}</p>
+    <p><strong>Purpose:</strong> {{ appointment.purpose }}</p>
+    <p><strong>Status:</strong> {{ appointment.status }}</p>
+
+    <br>
+    <a href="/appointments">Back to Appointments</a>
+</body>
+</html>

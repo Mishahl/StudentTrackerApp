@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Student</title>
+</head>
+<body>
+    <h1>Edit Student</h1>
+
+    <form method="POST">
+        <label>First Name:</label><br>
+        <input type="text" name="first_name" value="{{ student.first_name }}" required><br><br>
+
+        <label>Last Name:</label><br>
+        <input type="text" name="last_name" value="{{ student.last_name }}" required><br><br>
+
+        <label>Student Number:</label><br>
+        <input type="text" name="student_number" value="{{ student.student_number }}" required><br><br>
+
+        <label>Email:</label>
